@@ -1,0 +1,49 @@
+﻿<UserControl x:Class="Registration_wpf.elements.KartochkaPolzovatel"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:Registration_wpf.elements"
+             mc:Ignorable="d" Height="296" Width="215">
+    <Border Margin="14,1,10,0" Background="#FFFFE0DB" CornerRadius="10">
+        <Grid Background="#FFFFE0DB" Margin="0,10,0,10" >
+
+
+            <Image Source="{Binding Photo}" HorizontalAlignment="Left" Height="129" Margin="24,0,0,0" 
+           VerticalAlignment="Top" Width="131" Stretch="Uniform"/>
+
+            <TextBlock x:Name="nameclick" HorizontalAlignment="Left" Margin="166,0,0,0" TextWrapping="Wrap" 
+               Text="{Binding Id}" VerticalAlignment="Center" Foreground="#FFB8534E" 
+               FontWeight="Bold"   />
+
+            <TextBlock HorizontalAlignment="Left" Margin="10,154,0,0" TextWrapping="Wrap" 
+               Text="{Binding Phone}" VerticalAlignment="Top" 
+               Foreground="#FFC46565" />
+
+            <TextBlock HorizontalAlignment="Left" Margin="10,178,0,0" TextWrapping="Wrap" 
+               Text="{Binding Email}" VerticalAlignment="Top" Foreground="#FFCC7878" 
+                />
+
+
+
+
+            <TextBlock HorizontalAlignment="Left" Margin="10,202,0,0" TextWrapping="Wrap" 
+   Text="{Binding Name}" VerticalAlignment="Top" 
+   Foreground="#FF732C2C" FontWeight="Bold" 
+   RenderTransformOrigin="0.596,0.217" />
+
+            <TextBlock HorizontalAlignment="Left" Margin="10,221,0,0" TextWrapping="Wrap" 
+Text="{Binding Surname}" VerticalAlignment="Top" 
+Foreground="#FF732C2C" FontWeight="Bold" 
+RenderTransformOrigin="0.596,0.217" />
+            <TextBlock HorizontalAlignment="Center" Margin="0,202,0,0" TextWrapping="Wrap" 
+Text="{Binding Patronymic}" VerticalAlignment="Top" 
+Foreground="#FF732C2C" FontWeight="Bold"  
+RenderTransformOrigin="0.596,0.217" />
+            <Button x:Name="delete" Background="#FFFFE0DB" Content="удалить" HorizontalAlignment="Left" Margin="10,247,0,0" VerticalAlignment="Top" Width="59" Click="delete_Click"/>
+            <Button x:Name="_return" Background="#FFFFE0DB" Content="вернуть" HorizontalAlignment="Left" Margin="122,247,0,0" VerticalAlignment="Top" Width="59" Click="_return_Click"/>
+            <Label Foreground="#FF732C2C" Content="Номер пользователя:" HorizontalAlignment="Left" Margin="10,0,0,0" VerticalAlignment="Center"/>
+
+        </Grid>
+    </Border>
+</UserControl>

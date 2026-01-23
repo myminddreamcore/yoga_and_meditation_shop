@@ -1,0 +1,56 @@
+﻿<Window x:Class="Registration_wpf.Korzina"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Registration_wpf"
+        mc:Ignorable="d"
+        WindowState="Maximized"
+        Icon="C:\Users\User\source\repos\est_Api\Registration_wpf\Src\Снимок экрана 2025-10-29 152031.png"
+WindowStartupLocation="CenterScreen"
+        Title="корзина" Height="450" Width="800">
+    <Viewbox Stretch="Uniform">
+        <Grid Height="436" Width="797">
+            <Label Content="Корзина" HorizontalAlignment="Left" Margin="112,24,0,0" VerticalAlignment="Top" Foreground="#FF732C2C" FontWeight="Bold" FontSize="20"/>
+            <Label x:Name="vsego" Content="Всего:" HorizontalAlignment="Left" Margin="450,35,0,0" VerticalAlignment="Top" Foreground="#FF732C2C" FontWeight="Bold"/>
+            <Label x:Name="dostavka" Content="" HorizontalAlignment="Left" Margin="398,298,0,0" VerticalAlignment="Top" Foreground="#FFDF9791" FontWeight="Bold"/>
+            <Label x:Name="itog" Content="" HorizontalAlignment="Left" Margin="380,353,0,0" VerticalAlignment="Top" Foreground="#FFDF9791" FontWeight="Bold"/>
+            <Button x:Name="oformit" Content="оформить заказ" HorizontalAlignment="Left" Margin="525,394,0,0" VerticalAlignment="Top" Width="116" Foreground="#FFE1D2D2" Background="#FF732C2C" BorderBrush="#FF732C2C" Height="24" MouseDown="oformit_MouseDown" Click="oformit_Click">
+                <Button.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="10"/>
+                    </Style>
+                </Button.Resources>
+            </Button>
+            <Border Margin="37,382,473,10" Background="#FFFFE0DB" CornerRadius="10" RenderTransformOrigin="0.5,0.5">
+                <Border.RenderTransform>
+                    <TransformGroup>
+                        <ScaleTransform/>
+                        <SkewTransform/>
+                        <RotateTransform Angle="-0.106"/>
+                        <TranslateTransform/>
+                    </TransformGroup>
+                </Border.RenderTransform>
+                <Grid Margin="0,1,0,0">
+                    <Label Content="Главная" HorizontalAlignment="Right" Margin="0,21,221,0" VerticalAlignment="Top" Width="57" Height="29" Foreground="#FF7F3636" FontWeight="Bold"/>
+                    <Label Content="Корзина" HorizontalAlignment="Right" Margin="0,21,151,0" VerticalAlignment="Top" Width="65" Height="29" Foreground="#FF7F3636" FontWeight="Bold"/>
+                    <Label Content="Заказы" HorizontalAlignment="Right" Margin="0,21,72,0" VerticalAlignment="Top" Width="67" Height="29" Foreground="#FF7F3636" FontWeight="Bold"/>
+                    <Label Content="Профиль" HorizontalAlignment="Right" Margin="0,21,0,0" VerticalAlignment="Top" Width="72" Height="29" Foreground="#FF7F3636" FontWeight="Bold"/>
+                    <Image x:Name="glavnaya" Margin="18,0,225,15" Source="C:\Users\User\source\repos\est_Api\Registration_wpf\Src\Снимок экрана 2025-11-01 102642.png" MouseDown="glavnaya_MouseDown"/>
+                </Grid>
+            </Border>
+            <Image x:Name="zakazy" HorizontalAlignment="Left" Height="28" Margin="192,383,0,0" VerticalAlignment="Top" Width="56" Source="C:\Users\User\source\repos\est_Api\Registration_wpf\Src\Снимок экрана 2025-11-01 103117.png" MouseDown="zakazy_MouseDown"/>
+            <Image x:Name="korzina" HorizontalAlignment="Left" Height="28" Margin="118,383,0,0" VerticalAlignment="Top" Width="52" RenderTransformOrigin="0.708,0.551" Source="C:\Users\User\source\repos\est_Api\Registration_wpf\Src\Снимок экрана 2025-11-03 210548.png"/>
+            <Image x:Name="profil" HorizontalAlignment="Left" Height="26" Margin="265,383,0,0" VerticalAlignment="Top" Width="43" Source="C:\Users\User\source\repos\est_Api\Registration_wpf\Src\Снимок экрана 2025-11-01 104501.png" MouseDown="profil_MouseDown"/>
+            <ListView x:Name="ListViewTovars" Margin="180,60,198,143">
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+                        <local:KartochkaTovarKorzina Width="550" Height="160"/>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+            <TextBlock Foreground="#FFDF9791" x:Name="nonalichie" HorizontalAlignment="Left" Margin="611,34,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top"/>
+            
+        </Grid>
+    </Viewbox>
+</Window>

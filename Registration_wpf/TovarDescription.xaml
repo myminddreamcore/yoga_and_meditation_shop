@@ -1,0 +1,39 @@
+﻿<Window x:Class="Registration_wpf.TovarDescription"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Registration_wpf"
+        Icon="C:\Users\User\source\repos\est_Api\Registration_wpf\Src\Снимок экрана 2025-10-29 152031.png"
+        mc:Ignorable="d"
+        WindowState="Maximized"
+WindowStartupLocation="CenterScreen"
+        Title="Описание товара" Height="450" Width="800">
+    <Viewbox Stretch="Uniform">
+        <Grid Height="447" Width="815">
+            <Image x:Name="nazadglavnaya" Margin="10,24,744,370" Source="C:\Users\User\source\repos\est_Api\Registration_wpf\Src\Image2.png" Stretch="Fill" MouseDown="nazadglavnaya_MouseDown"/>
+            <TextBox IsReadOnly="True"  HorizontalAlignment="Left" Height="336" Margin="89,0,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Center" Width="658" Background="#FFF9E5E4" BorderBrush="#FFF9E5E4">
+                <TextBox.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="10"/>
+                    </Style>
+                </TextBox.Resources>
+            </TextBox>
+            <Label x:Name="name" Content="Коврик для йоги и медитации" HorizontalAlignment="Left" Margin="315,64,0,0" VerticalAlignment="Top" FontWeight="Bold" Foreground="#FF7C0C0C" FontSize="16"/>
+            <Image x:Name="photo" HorizontalAlignment="Left" Height="226" Margin="119,76,0,0" VerticalAlignment="Top" Width="161" />
+            <TextBlock x:Name="description" TextWrapping="Wrap" Text="Розовый коврик для йоги: Гармония стиля и комфорта &#xD;&#xA;Наш коврик нежного розового цвета — это идеальный спутник &#xD;&#xA;для вашей практики. Нежный оттенок розового создает ощущение&#xD;&#xA; умиротворения и заботы о себе. Коврик обладает идеальным&#xD;&#xA; сцеплением с поверхностью, предотвращая скольжение даже в &#xD;&#xA;самых сложных асанах, а достаточная толщина обеспечивает &#xD;&#xA;комфорт и амортизацию для суставов. &#xD;&#xA;Превратите каждую тренировку в ритуал красоты и гармонии." HorizontalAlignment="Left" Margin="315,115,0,0" VerticalAlignment="Top" Height="144" Width="411" Background="Transparent" Foreground="#FFA41515"/>
+            <Label x:Name="rate" Content="5.0" HorizontalAlignment="Left" Margin="242,303,0,0" VerticalAlignment="Top" Foreground="#FFA41515"/>
+            <Label x:Name="zen" Content="600 рублей" HorizontalAlignment="Left" Margin="119,303,0,0" VerticalAlignment="Top" Foreground="#FFA41515" FontStyle="Italic"/>
+            <Image Margin="273,303,504,113" Source="C:\Users\User\source\repos\est_Api\Registration_wpf\Src\Image3.png" Stretch="Fill"/>
+            <Button x:Name="add" Content="в корзину +" HorizontalAlignment="Left" Height="38" Margin="562,340,0,0" 
+    VerticalAlignment="Top" Width="164" Background="#FF732C2C" BorderBrush="#FF732C2C" 
+    Foreground="#FFF9E5E4" Click="add_Click">
+                <Button.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="10"/>
+                    </Style>
+                </Button.Resources>
+            </Button>
+        </Grid>
+    </Viewbox>
+</Window>

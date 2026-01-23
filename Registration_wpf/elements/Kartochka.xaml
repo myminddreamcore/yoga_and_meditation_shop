@@ -1,0 +1,44 @@
+﻿<UserControl x:Class="Registration_wpf.Kartochka"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:Registration_wpf"
+             mc:Ignorable="d" Height="140" Width="100">
+    <Viewbox Stretch="Uniform">
+        <Border Margin="10,0,10,0" Background="#FFFFE0DB" CornerRadius="10" Height="304" Width="198">
+            <Grid Background="#FFFFE0DB"  Width="188" Height="294" >
+
+
+                <Image Source="{Binding Photo}" HorizontalAlignment="Left" Height="146" Margin="24,0,0,0" 
+                   VerticalAlignment="Top" Width="131" Stretch="Uniform"/>
+
+                <TextBlock x:Name="nameclick" HorizontalAlignment="Left" Margin="20,147,0,0" TextWrapping="Wrap" 
+                       Text="{Binding Name}" VerticalAlignment="Top" Foreground="#FFB8534E" 
+                       FontWeight="Bold" FontSize="22" MouseDown="nameclick_MouseDown"/>
+
+                <TextBlock HorizontalAlignment="Left" Margin="15,216,0,0" TextWrapping="Wrap" 
+                       Text="{Binding Price, StringFormat={}{0} руб.}" VerticalAlignment="Top" 
+                       Foreground="#FFC46565" />
+
+
+                <Button x:Name="add" Content="в корзину +" HorizontalAlignment="Left" Height="38" Margin="10,251,0,0" 
+                    VerticalAlignment="Top" Width="164" Background="#FF732C2C" BorderBrush="#FF732C2C" 
+                    Foreground="#FFF9E5E4" Click="add_Click">
+                    <Button.Resources>
+                        <Style TargetType="Border">
+                            <Setter Property="CornerRadius" Value="10"/>
+                        </Style>
+                    </Button.Resources>
+                </Button>
+
+                <TextBlock HorizontalAlignment="Left" Margin="154,229,0,0" TextWrapping="Wrap" 
+                       Text="{Binding Rating, StringFormat={}{0:0.0}}" VerticalAlignment="Top" 
+                       Foreground="#FF732C2C" FontWeight="Bold" FontSize="16" 
+                       RenderTransformOrigin="0.596,0.217" Width="34"/>
+                <Label Foreground="#FF732C2C" Content="В наличии: " HorizontalAlignment="Left" Margin="10,227,0,0" VerticalAlignment="Top"/>
+                <TextBlock Text= "{Binding Col}" Foreground="#FF732C2C" HorizontalAlignment="Left" Margin="92,233,0,0" TextWrapping="Wrap"  VerticalAlignment="Top"/>
+            </Grid>
+        </Border>
+    </Viewbox>
+</UserControl>

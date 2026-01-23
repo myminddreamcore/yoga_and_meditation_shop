@@ -1,0 +1,112 @@
+[
+  {
+    "Id": 1,
+    "Name": "Коврик для йоги",
+    "Description": "Профессиональный коврик для йоги с повышенным сцеплением. Изготовлен из экологически чистых материалов, обеспечивает надежную поддержку во время практики. Идеален для начинающих и опытных йогов.",
+    "Photo": "C:\\Users\\User\\source\\repos\\Vending_Machines\\WPF_Vending_machine\\Photoes\\DotRed24.png",
+    "PhotoMobile": null,
+    "Col": 0,
+    "Rating": 4.7,
+    "Price": 500.0,
+    "Razdel": "медитация"
+  },
+  {
+    "Id": 2,
+    "Name": "Мяч для йоги",
+    "Description": "Универсальный мяч для фитнеса и йоги. Улучшает баланс и координацию, подходит для реабилитационных упражнений. Выдерживает нагрузку до 300 кг.",
+    "Photo": "C:\\Users\\User\\source\\repos\\est_Api\\est_Api\\Photoes\\фото мяча.jpg",
+    "PhotoMobile": "https://avatars.mds.yandex.net/i?id=a11956ceb8a3e50510d0da8b6741066e_l-4322170-images-thumbs&n=13",
+    "Col": 0,
+    "Rating": 4.5,
+    "Price": 400.0,
+    "Razdel": "йога"
+  },
+  {
+    "Id": 3,
+    "Name": "Аромапалочки",
+    "Description": "Набор натуральных аромапалочек с разнообразными ароматами. Создают уютную атмосферу, способствуют релаксации и медитации. В наборе 20 палочек разных ароматов.",
+    "Photo": "C:\\Users\\User\\source\\repos\\est_Api\\est_Api\\Photoes\\фото благовоний.jpg",
+    "PhotoMobile": "https://avatars.mds.yandex.net/i?id=4026d1bf94a5ce07c8bf8699eb48f6da5813b33a-5009205-images-thumbs&n=13",
+    "Col": 2,
+    "Rating": 4.9,
+    "Price": 300.0,
+    "Razdel": "медитация"
+  },
+  {
+    "Id": 4,
+    "Name": "Блоки",
+    "Description": "Парные йога-блоки из высококачественного пеноматериала. Помогают в выполнении сложных асан, обеспечивают дополнительную поддержку. Легкие и прочные, подходят для ежедневного использования.",
+    "Photo": "C:\\Users\\User\\source\\repos\\est_Api\\est_Api\\Photoes\\фото блоков.jpg",
+    "PhotoMobile": "https://avatars.mds.yandex.net/get-mpic/7690783/img_id7105198351276414921.jpeg/orig",
+    "Col": 8,
+    "Rating": 4.8,
+    "Price": 300.0,
+    "Razdel": "йога"
+  },
+  {
+    "Id": 5,
+    "Name": "Массажный мяч",
+    "Description": "Терапевтический массажный мяч для глубокой проработки мышц. Эффективен для снятия напряжения в спине, стопах и плечах. Идеален для самомассажа после тренировок.",
+    "Photo": "C:\\Users\\User\\source\\repos\\est_Api\\est_Api\\Photoes\\фото масаж мяча.jpg",
+    "PhotoMobile": "https://avatars.mds.yandex.net/i?id=28b6b288d345ba3f3ef15da0ee021b72478f838b-2466270-images-thumbs&n=13",
+    "Col": 4,
+    "Rating": 4.6,
+    "Price": 300.0,
+    "Razdel": "йога"
+  },
+  {
+    "Id": 6,
+    "Name": "Подставка для благовоний",
+    "Description": "Элегантная деревянная подставка для аромапалочек ручной работы. Украшена резными узорами, обеспечивает безопасное использование благовоний. Подходит для любого интерьера.",
+    "Photo": "C:\\Users\\User\\source\\repos\\est_Api\\est_Api\\Photoes\\фото подставки.jpg",
+    "PhotoMobile": "https://avatars.mds.yandex.net/i?id=1765ab91a16e5bcbd417c9c460170beb_l-3644822-images-thumbs&n=13",
+    "Col": 4,
+    "Rating": 4.4,
+    "Price": 300.0,
+    "Razdel": "медитация"
+  },
+  {
+    "Id": 7,
+    "Name": "Массажный ролл",
+    "Description": "Профессиональный массажный ролл для миофасциального релиза. Помогает снять мышечное напряжение, улучшить гибкость и ускорить восстановление после физических нагрузок.",
+    "Photo": "C:\\Users\\User\\source\\repos\\est_Api\\est_Api\\Photoes\\фото рола.jpg",
+    "PhotoMobile": "https://cdn.vseinstrumenti.ru/images/goods/sport-i-turizm/tovary-dlya-sporta/9472784/560x504/130761968.jpg",
+    "Col": 17,
+    "Rating": 4.9,
+    "Price": 300.0,
+    "Razdel": "йога"
+  },
+  {
+    "Id": 8,
+    "Name": "Свечи для медитации",
+    "Description": "Набор ароматических свечей для создания медитативной атмосферы. Изготовлены из натурального соевого воска с эфирными маслами. Горят до 40 часов каждая.",
+    "Photo": "C:\\Users\\User\\source\\repos\\est_Api\\est_Api\\Photoes\\фото свечей.jpg",
+    "PhotoMobile": "https://avatars.mds.yandex.net/i?id=3d00c211b5ec6343b65927c3d145bbcb_l-9152516-images-thumbs&n=13",
+    "Col": 29,
+    "Rating": 4.7,
+    "Price": 300.0,
+    "Razdel": "медитация"
+  },
+  {
+    "Id": 9,
+    "Name": "костюм для йоги",
+    "Description": "очень эластичный",
+    "Photo": "C:\\Users\\User\\Pictures\\Camera Roll\\костюм для йоги.jpg",
+    "PhotoMobile": "https://avatars.mds.yandex.net/i?id=3af1698d45e5ff30a246764074ac20e4aa59ea96-5235164-images-thumbs&n=13",
+    "Col": 5,
+    "Rating": 5.0,
+    "Price": 1000.0,
+    "Razdel": "йога"
+  },
+  {
+    "Id": 10,
+    "Name": "Красный мяч",
+    "Description": "Очень сильно красный мяч",
+    "Photo": "C:\\Users\\User\\source\\repos\\Vending_Machines\\WPF_Vending_machine\\Photoes\\DotRed24.png",
+    "PhotoMobile": null,
+    "Col": 5,
+    "Rating": 4.6,
+    "Price": 200.0,
+    "Razdel": "медитация"
+  }
+]

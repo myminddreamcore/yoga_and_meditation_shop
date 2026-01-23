@@ -1,0 +1,256 @@
+[
+  {
+    "Id": 1,
+    "Surname": "Башлыкова",
+    "Name": "Дарья",
+    "Patronymic": "Александровна",
+    "Email": "bashlykovadaria@mail.ru",
+    "Password": "070507",
+    "Phone": "89174875756",
+    "Role": "Администратор",
+    "status": "Действителен",
+    "Photo": null,
+    "PhotoMobile": null,
+    "adresses": [],
+    "docs": {}
+  },
+  {
+    "Id": 2,
+    "Surname": "Фазлыева",
+    "Name": "Азалия",
+    "Patronymic": "Александровна",
+    "Email": "antoshka!7@mail.ru",
+    "Password": "antoshka!",
+    "Phone": "89174875754",
+    "Role": "Пользователь",
+    "status": "Действителен",
+    "Photo": "C:\\Users\\User\\Pictures\\Без имени.png",
+    "PhotoMobile": null,
+    "adresses": [
+      "ул. аа д. а кв.а",
+      "ул. в д. в кв.в",
+      "ул. h д. h кв.h",
+      "ул. революционная д. 34 кв.29",
+      "ул. авыфавыфавыфавыфаывф д. 32 кв.322"
+    ],
+    "docs": {
+      "3": "C:\\Users\\User\\source\\repos\\est_Api\\est_Api\\Receipts\\Receipt_Order_3_20251117_233314.txt",
+      "4": "C:\\Users\\User\\source\\repos\\est_Api\\est_Api\\Receipts\\Receipt_Order_4_20251118_130741.txt",
+      "6": "C:\\Users\\User\\source\\repos\\est_Api\\est_Api\\Receipts\\Receipt_Order_6_20251118_161444.txt",
+      "12": "C:\\Users\\User\\source\\repos\\est_Api\\est_Api\\Receipts\\Receipt_Order_12_20251121_130743.txt",
+      "13": "C:\\Users\\User\\source\\repos\\est_Api\\est_Api\\Receipts\\Receipt_Order_13_20251121_230305.txt",
+      "14": "C:\\Users\\User\\source\\repos\\est_Api\\est_Api\\Receipts\\Receipt_Order_14_20251122_101049.txt",
+      "15": "C:\\Users\\User\\source\\repos\\est_Api\\est_Api\\Receipts\\Receipt_Order_15_20251123_125548.txt",
+      "16": "C:\\Users\\User\\source\\repos\\est_Api\\est_Api\\Receipts\\Receipt_Order_16_20251123_161059.txt",
+      "17": "C:\\Users\\User\\source\\repos\\est_Api\\est_Api\\Receipts\\Receipt_Order_17_20251129_192830.txt",
+      "18": "C:\\Users\\User\\source\\repos\\est_Api\\est_Api\\Receipts\\Receipt_Order_18_20251207_193910.txt",
+      "19": "C:\\Users\\User\\source\\repos\\est_Api\\est_Api\\Receipts\\Receipt_Order_19_20251207_194141.txt",
+      "20": "C:\\Users\\User\\source\\repos\\est_Api\\est_Api\\Receipts\\Receipt_Order_20_20251207_194421.txt",
+      "21": "C:\\Users\\User\\source\\repos\\est_Api\\est_Api\\Receipts\\Receipt_Order_21_20251207_215205.txt",
+      "22": "C:\\Users\\User\\source\\repos\\est_Api\\est_Api\\Receipts\\Receipt_Order_22_20251208_081210.txt",
+      "23": "C:\\Users\\User\\source\\repos\\est_Api\\est_Api\\Receipts\\Receipt_Order_23_20251211_084204.txt",
+      "24": "C:\\Users\\User\\source\\repos\\est_Api\\est_Api\\Receipts\\Receipt_Order_24_20251214_171759.txt",
+      "25": "C:\\Users\\User\\source\\repos\\est_Api\\est_Api\\Receipts\\Receipt_Order_25_20251214_171842.txt",
+      "26": "C:\\Users\\User\\source\\repos\\est_Api\\est_Api\\Receipts\\Receipt_Order_26_20251214_182857.txt"
+    }
+  },
+  {
+    "Id": 3,
+    "Surname": "Иванов",
+    "Name": "Иван",
+    "Patronymic": "Иванович",
+    "Email": "q@mail.ru",
+    "Password": "Qwerty8-",
+    "Phone": "89174875756",
+    "Role": "Пользователь",
+    "status": "Действителен",
+    "Photo": "C:\\Users\\User\\Pictures\\afd1df9d24e684f289e1ab311185f150.jpg",
+    "PhotoMobile": null,
+    "adresses": [],
+    "docs": {}
+  },
+  {
+    "Id": 4,
+    "Surname": "rdtfy",
+    "Name": "fgsdfgh",
+    "Patronymic": "dfgh",
+    "Email": "snezok123@gmail.ry",
+    "Password": "Pavl134!",
+    "Phone": "89867074874",
+    "Role": "Пользователь",
+    "status": "Действителен",
+    "Photo": null,
+    "PhotoMobile": null,
+    "adresses": [
+      "ул. кирова д. 65 кв.222"
+    ],
+    "docs": {
+      "7": "C:\\Users\\User\\source\\repos\\est_Api\\est_Api\\Receipts\\Receipt_Order_7_20251119_121127.txt",
+      "8": "C:\\Users\\User\\source\\repos\\est_Api\\est_Api\\Receipts\\Receipt_Order_8_20251119_121431.txt",
+      "9": "C:\\Users\\User\\source\\repos\\est_Api\\est_Api\\Receipts\\Receipt_Order_9_20251119_140415.txt"
+    }
+  },
+  {
+    "Id": 5,
+    "Surname": "rtyuuuytfrde",
+    "Name": "gfff",
+    "Patronymic": "fcggfchg",
+    "Email": "fdgfhgj@fggh.rt",
+    "Password": "Hcgtdg1$",
+    "Phone": "79196196850",
+    "Role": "Пользователь",
+    "status": "Удален",
+    "Photo": null,
+    "PhotoMobile": null,
+    "adresses": [],
+    "docs": {}
+  },
+  {
+    "Id": 6,
+    "Surname": "bbfj",
+    "Name": "fhkds",
+    "Patronymic": "jfnkhsdb",
+    "Email": "hgffksfjv@mail.ru",
+    "Password": "@356dfddgT",
+    "Phone": "79196196850",
+    "Role": "Пользователь",
+    "status": "Удален",
+    "Photo": "C:\\Users\\User\\Pictures\\image-28-09-24-01-09.jpg",
+    "PhotoMobile": null,
+    "adresses": [
+      "ул. впро д. 22 кв.67"
+    ],
+    "docs": {
+      "5": "C:\\Users\\User\\source\\repos\\est_Api\\est_Api\\Receipts\\Receipt_Order_5_20251118_155507.txt"
+    }
+  },
+  {
+    "Id": 7,
+    "Surname": "vhjmn",
+    "Name": "g",
+    "Patronymic": "g",
+    "Email": "weril@dfghj.ru",
+    "Password": "3e4t5/7F",
+    "Phone": "88888888888",
+    "Role": "Пользователь",
+    "status": "Действителен",
+    "Photo": null,
+    "PhotoMobile": null,
+    "adresses": [],
+    "docs": {}
+  },
+  {
+    "Id": 8,
+    "Surname": "wertrewweretrerwerteffffffffffffffffffffffffffsd",
+    "Name": "jfdlsjfsdkfjskdjfkl",
+    "Patronymic": "",
+    "Email": "sharipova.diana@mail.RWE",
+    "Password": "\\\\\\\\DFSDFSDFDSfsd_43423",
+    "Phone": "89954765435",
+    "Role": "Пользователь",
+    "status": "Удален",
+    "Photo": null,
+    "PhotoMobile": null,
+    "adresses": [
+      "ул. dasfzd д. 23 кв.3"
+    ],
+    "docs": {
+      "10": "C:\\Users\\User\\source\\repos\\est_Api\\est_Api\\Receipts\\Receipt_Order_10_20251119_163722.txt",
+      "11": "C:\\Users\\User\\source\\repos\\est_Api\\est_Api\\Receipts\\Receipt_Order_11_20251119_164116.txt"
+    }
+  },
+  {
+    "Id": 9,
+    "Surname": "bashlykova",
+    "Name": "Daria",
+    "Patronymic": "aleksandrovna",
+    "Email": "bashlykova@mail.ru",
+    "Password": "Asdfg123_",
+    "Phone": "89174875756",
+    "Role": "Пользователь",
+    "status": "Действителен",
+    "Photo": null,
+    "PhotoMobile": null,
+    "adresses": [],
+    "docs": {}
+  },
+  {
+    "Id": 10,
+    "Surname": "dfg",
+    "Name": "ghj",
+    "Patronymic": "jkl",
+    "Email": "werftghjnhbv@mail.ru",
+    "Password": "Asdf123_",
+    "Phone": "87162736465",
+    "Role": "Пользователь",
+    "status": "Действителен",
+    "Photo": null,
+    "PhotoMobile": null,
+    "adresses": [],
+    "docs": {}
+  },
+  {
+    "Id": 11,
+    "Surname": "sadefrgthyj",
+    "Name": "sdfghy",
+    "Patronymic": "fvgh",
+    "Email": "sdfghjmk@mail.ru",
+    "Password": "Asdfgghj123",
+    "Phone": "212345672345",
+    "Role": "Пользователь",
+    "status": "Действителен",
+    "Photo": null,
+    "PhotoMobile": null,
+    "adresses": [],
+    "docs": {}
+  },
+  {
+    "Id": 12,
+    "Surname": "Иванов",
+    "Name": "Иван",
+    "Patronymic": "Иванович",
+    "Email": "w@mail.ru",
+    "Password": "Qwerty1!",
+    "Phone": "89174875755",
+    "Role": "Пользователь",
+    "status": "Действителен",
+    "Photo": null,
+    "PhotoMobile": null,
+    "adresses": [],
+    "docs": {}
+  },
+  {
+    "Id": 13,
+    "Surname": "Иванов",
+    "Name": "Дмитрий",
+    "Patronymic": "Алексеевич",
+    "Email": "P@mail.ru",
+    "Password": "Qwerty!2",
+    "Phone": "89174875751",
+    "Role": "Пользователь",
+    "status": "Действителен",
+    "Photo": "C:\\Users\\User\\Pictures\\afd1df9d24e684f289e1ab311185f150.jpg",
+    "PhotoMobile": null,
+    "adresses": [],
+    "docs": {
+      "27": "C:\\Users\\User\\source\\repos\\est_Api\\est_Api\\Receipts\\Receipt_Order_27_20251216_134944.txt"
+    }
+  },
+  {
+    "Id": 14,
+    "Surname": "Ivanov",
+    "Name": "Ivan",
+    "Patronymic": "Ivanovych",
+    "Email": "R@mail.ru",
+    "Password": "Asdfg!12",
+    "Phone": "89174875732",
+    "Role": "Пользователь",
+    "status": "Действителен",
+    "Photo": null,
+    "PhotoMobile": null,
+    "adresses": [],
+    "docs": {
+      "28": "C:\\Users\\User\\source\\repos\\est_Api\\est_Api\\Receipts\\Receipt_Order_28_20251216_152021.txt"
+    }
+  }
+]

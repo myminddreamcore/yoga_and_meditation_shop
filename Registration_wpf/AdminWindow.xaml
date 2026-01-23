@@ -1,0 +1,66 @@
+﻿<Window x:Class="Registration_wpf.AdminWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Registration_wpf.elements"
+        mc:Ignorable="d"
+        WindowState="Maximized"
+        WindowStartupLocation="CenterScreen"
+        Icon="C:\Users\User\source\repos\est_Api\Registration_wpf\Src\Снимок экрана 2025-10-29 152031.png"
+        Title="окно админа товары" Height="450" Width="800">
+    <Viewbox Stretch="Uniform">
+        <Grid Height="434" Width="798">
+        <Label Content="Окно администратора" HorizontalAlignment="Left" Margin="35,21,0,0" VerticalAlignment="Top" Foreground="#FF732525" FontWeight="Bold" FontSize="22"/>
+        <Button x:Name="___goout" Content="" HorizontalAlignment="Left" Margin="735,10,0,0" VerticalAlignment="Top" Width="55" Height="62"  BorderBrush="White" Click="___goout_Click">
+            <Button.Background>
+                <ImageBrush ImageSource="C:\Users\User\source\repos\est_Api\Registration_wpf\Src\Снимок экрана 2025-10-29 160107.png"/>
+            </Button.Background>
+        </Button>
+        <Label Content="выход" HorizontalAlignment="Left" Margin="741,65,0,0" VerticalAlignment="Top" Foreground="#FF732525"/>
+            <TextBox IsReadOnly="True" HorizontalAlignment="Left" Height="323" Margin="35,78,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="83" Background="#FFFFE1DF" BorderBrush="#FFFFE1DF">
+            <TextBox.Resources>
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="10"/>
+                </Style>
+            </TextBox.Resources>
+        </TextBox>
+        <Image x:Name="zakazy" Margin="48,95,698,274" Source="C:\Users\User\source\repos\est_Api\Registration_wpf\Src\Image1.png" Stretch="Fill" MouseDown="zakazy_MouseDown"/>
+        <Image Margin="46,193,692,148" Source="C:\Users\User\source\repos\est_Api\Registration_wpf\Src\Image13456789.png" Stretch="Fill"/>
+        <Image x:Name="polzovateli" Margin="50,309,696,54" Source="C:\Users\User\source\repos\est_Api\Registration_wpf\Src\users.png" Stretch="Fill" MouseDown="polzovateli_MouseDown"/>
+        <ScrollViewer VerticalScrollBarVisibility="Auto"
+   Margin="160,96,20,54">
+            <ItemsControl x:Name="ItemsControlTovars">
+                <ItemsControl.ItemsPanel>
+                    <ItemsPanelTemplate>
+                        <WrapPanel Orientation="Horizontal" 
+               HorizontalAlignment="Left"
+               VerticalAlignment="Top"/>
+                    </ItemsPanelTemplate>
+                </ItemsControl.ItemsPanel>
+
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <local:KartochkaTovarAdmin  Margin="10" Width="350" Height="480"/>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+        </ScrollViewer>
+            <Button x:Name="add" Content="+" Foreground="#FFFFE1DF"  Background="#FF732525" HorizontalAlignment="Left" Margin="735,385,0,0" VerticalAlignment="Top" FontSize="18" Height="39" Width="43" Click="add_Click">
+                <Button.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="10"/>
+                    </Style>
+                </Button.Resources>
+            </Button>
+            <TextBox  x:Name="search" HorizontalAlignment="Left" Margin="163,69,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="224" Height="24" Background="#FFFFE0DB" TextChanged="search_TextChanged" PreviewKeyDown="search_PreviewKeyDown" PreviewTextInput="search_PreviewTextInput">
+                <TextBox.Resources>
+                    <Style TargetType="{x:Type Border}">
+                        <Setter Property="CornerRadius" Value="10"/>
+                    </Style>
+                </TextBox.Resources>
+            </TextBox>
+            <Image x:Name="poisk" Margin="356,71,422,343" Source="C:\Users\User\source\repos\est_Api\Registration_wpf\Src\Image4.png" Stretch="Fill" MouseDown="poisk_MouseDown"/>
+        </Grid>
+    </Viewbox>
+</Window>

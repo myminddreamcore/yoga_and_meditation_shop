@@ -1,0 +1,22 @@
+[
+  {
+    "id_busket": 1,
+    "id_user": 3,
+    "Col_tovar": 1,
+    "Id_tovar": 4,
+    "Photo": "C:\\Users\\User\\source\\repos\\est_Api\\est_Api\\Photoes\\фото блоков.jpg",
+    "PhotoMobile": null,
+    "Price": 300.0,
+    "Name": "Блоки"
+  },
+  {
+    "id_busket": 2,
+    "id_user": 14,
+    "Col_tovar": 1,
+    "Id_tovar": 6,
+    "Photo": null,
+    "PhotoMobile": "https://avatars.mds.yandex.net/i?id=1765ab91a16e5bcbd417c9c460170beb_l-3644822-images-thumbs&n=13",
+    "Price": 300.0,
+    "Name": "Подставка для благовоний"
+  }
+]

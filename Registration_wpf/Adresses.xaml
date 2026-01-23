@@ -1,0 +1,27 @@
+﻿<Window x:Class="Registration_wpf.Adresses"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Registration_wpf"
+        mc:Ignorable="d"
+                WindowState="Maximized"
+        
+WindowStartupLocation="CenterScreen"
+        Icon="C:\Users\User\source\repos\est_Api\Registration_wpf\Src\Снимок экрана 2025-10-29 152031.png"
+        Title="адреса" Height="450" Width="800">
+    <Viewbox Stretch="Uniform">
+        <Grid Height="434" Width="804">
+            <Label Foreground="#FF732525" Content="Ваши адреса доставки:" HorizontalAlignment="Left" Margin="72,23,0,0" VerticalAlignment="Top" FontSize="22" FontWeight="Bold"/>
+            <Image x:Name="nazadkorzina" Margin="10,24,744,370" Source="C:\Users\User\source\repos\est_Api\Registration_wpf\Src\Image2.png" Stretch="Fill" MouseDown="nazadkorzina_MouseDown"/>
+            <ListBox x:Name="lb" Foreground="#FF732525" Margin="146,84,187,33" Background="#FFF0D5D2" />
+            <Button x:Name="del" Content="удалить" HorizontalAlignment="Left" Margin="664,377,0,0" VerticalAlignment="Top" Width="60" Background="#FFF0D5D2" Foreground="#FF8F2B2B" BorderBrush="#FFAC4E4E" Click="del_Click">
+                <Button.Resources>
+                    <Style TargetType="{x:Type Border}">
+                        <Setter Property="CornerRadius" Value="10"/>
+                    </Style>
+                </Button.Resources>
+            </Button>
+        </Grid>
+    </Viewbox>
+</Window>

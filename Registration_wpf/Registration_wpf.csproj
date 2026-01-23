@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net8.0-windows</TargetFramework>
+		<Nullable>disable</Nullable>
+		<ImplicitUsings>disable</ImplicitUsings>
+		<UseWPF>true</UseWPF>
+		<UseWindowsForms>false</UseWindowsForms>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\est_Api\est_Api.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Resource Include="Src\Снимок экрана 2025-10-25 153153.png" />
+		<Resource Include="Src\Снимок экрана 2025-10-29 152031.png" />
+		<Resource Include="Src\Снимок экрана 2025-10-29 160107.png" />
+		<Resource Include="Src\Снимок экрана 2025-10-29 165007.png" />
+		<Resource Include="Src\Снимок экрана 2025-11-01 102642.png" />
+		<Resource Include="Src\Снимок экрана 2025-11-01 103023.png" />
+		<Resource Include="Src\Снимок экрана 2025-11-01 103117.png" />
+		<Resource Include="Src\Снимок экрана 2025-11-01 103202.png" />
+		<Resource Include="Src\Снимок экрана 2025-11-01 104352.png" />
+		<Resource Include="Src\Снимок экрана 2025-11-01 104501.png" />
+		<Resource Include="Src\Снимок экрана 2025-11-03 204938.png" />
+		<Resource Include="Src\Снимок экрана 2025-11-03 210548.png" />
+	</ItemGroup>
+
+</Project>

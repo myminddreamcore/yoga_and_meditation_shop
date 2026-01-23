@@ -1,0 +1,81 @@
+﻿<Window x:Class="Registration_wpf.elements.OpisanieTovaraAdmin"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Registration_wpf.elements"
+        mc:Ignorable="d"
+                WindowState="Maximized"
+WindowStartupLocation="CenterScreen"
+        Icon="C:\Users\User\source\repos\est_Api\Registration_wpf\Src\Снимок экрана 2025-10-29 152031.png"
+        Title="описание товара" Height="381" Width="559">
+    <Viewbox Stretch="Uniform">
+        <Grid Height="380" Width="544">
+            <Label Foreground="#FF732525" Content="Название:" HorizontalAlignment="Left" Margin="81,10,0,0" VerticalAlignment="Top"/>
+            <TextBox Foreground="#FF732525" Background="#FFFFE1DF" x:Name="name" HorizontalAlignment="Left" Margin="192,10,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="299" Height="26" PreviewTextInput="name_PreviewTextInput">
+                <TextBox.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="10"/>
+                    </Style>
+                </TextBox.Resources>
+            </TextBox>
+            <TextBlock Foreground="#FF732525" HorizontalAlignment="Left" Margin="89,55,0,0" TextWrapping="Wrap" Text="Описание:" VerticalAlignment="Top"/>
+            <TextBox Foreground="#FF732525" Background="#FFFFE1DF" x:Name="description" HorizontalAlignment="Left" Margin="192,63,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="299" Height="69" PreviewTextInput="description_PreviewTextInput">
+                <TextBox.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="10"/>
+                    </Style>
+                </TextBox.Resources>
+            </TextBox>
+            <TextBlock Foreground="#FF732525" HorizontalAlignment="Left" Margin="89,162,0,0" TextWrapping="Wrap" Text="Цена:" VerticalAlignment="Top"/>
+            <TextBox Foreground="#FF732525" Background="#FFFFE1DF" x:Name="zen" HorizontalAlignment="Left" Margin="192,162,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="150" Height="23" PreviewTextInput="zen_PreviewTextInput">
+                <TextBox.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="10"/>
+                    </Style>
+                </TextBox.Resources>
+            </TextBox>
+            <Label Foreground="#FF732525" Content="Количество:" HorizontalAlignment="Left" Margin="81,221,0,0" VerticalAlignment="Top"/>
+            <TextBox Foreground="#FF732525" Background="#FFFFE1DF" x:Name="col" HorizontalAlignment="Left" Margin="192,225,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="150" Height="22" PreviewTextInput="col_PreviewTextInput">
+                <TextBox.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="10"/>
+                    </Style>
+                </TextBox.Resources>
+            </TextBox>
+            <TextBlock Foreground="#FF732525" HorizontalAlignment="Left" Margin="89,278,0,0" TextWrapping="Wrap" Text="Раздел:" VerticalAlignment="Top"/>
+            <TextBox Foreground="#FF732525" Background="#FFFFE1DF" x:Name="rating" HorizontalAlignment="Left" Margin="192,321,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="150" Height="22" PreviewTextInput="rating_PreviewTextInput">
+                <TextBox.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="10"/>
+                    </Style>
+                </TextBox.Resources>
+            </TextBox>
+            <ComboBox x:Name="razdel" HorizontalAlignment="Left" Margin="192,275,0,0" VerticalAlignment="Top" Width="150"/>
+            <TextBlock Foreground="#FF732525" HorizontalAlignment="Left" Margin="86,327,0,0" TextWrapping="Wrap" Text="Рейтинг:" VerticalAlignment="Top"/>
+            <Button Foreground="#FF732525" Background="#FFFFE1DF" x:Name="photo" Content="выбрать фото" HorizontalAlignment="Left" Margin="394,0,0,0" VerticalAlignment="Center" Width="97" Click="photo_Click">
+                <Button.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="10"/>
+                    </Style>
+                </Button.Resources>
+            </Button>
+            <Button Visibility="Hidden" Foreground="#FF732525" Background="#FFFFE1DF" x:Name="redact" Content="отредактировать" HorizontalAlignment="Left" Margin="394,286,0,0" VerticalAlignment="Top" Width="97" Click="redact_Click">
+                <Button.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="10"/>
+                    </Style>
+                </Button.Resources>
+            </Button>
+            <Button Visibility="Hidden" Foreground="#FF732525" Background="#FFFFE1DF" x:Name="add" Content="добавить" HorizontalAlignment="Left" Margin="394,328,0,0" VerticalAlignment="Top" Width="97" Click="add_Click">
+                <Button.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="10"/>
+                    </Style>
+                </Button.Resources>
+            </Button>
+            <Image x:Name="obratno" HorizontalAlignment="Left" Height="52" Margin="10,5,0,0" Source="C:\Users\User\source\repos\est_Api\Registration_wpf\Src\Image2.png" VerticalAlignment="Top" Width="57" MouseDown="obratno_MouseDown"/>
+
+        </Grid>
+    </Viewbox>
+</Window>

@@ -1,0 +1,98 @@
+﻿<Window x:Class="Registration_wpf.Orders"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Registration_wpf"
+        Icon="C:\Users\User\source\repos\est_Api\Registration_wpf\Src\Снимок экрана 2025-10-29 152031.png"
+        xmlns:models="clr-namespace:est_Api.models;assembly=est_Api"
+        mc:Ignorable="d"
+        WindowState="Maximized"
+WindowStartupLocation="CenterScreen"
+        Title="заказы" Height="450" Width="800">
+    <Viewbox Stretch="Uniform">
+        <Grid Height="436" Width="797">
+            <TextBox HorizontalAlignment="Left" Height="22" Margin="420,19,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="96" Background="#FFBB7575" BorderBrush="#FFBB7575">
+                <TextBox.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="10"/>
+                    </Style>
+                </TextBox.Resources>
+            </TextBox>
+            <TextBox HorizontalAlignment="Left" Height="22" Margin="420,19,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="96" Background="#FFBB7575" BorderBrush="#FFBB7575">
+                <TextBox.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="10"/>
+                    </Style>
+                </TextBox.Resources>
+            </TextBox>
+            <Label Content="Мои заказы" HorizontalAlignment="Left" Margin="31,11,0,0" VerticalAlignment="Top" Foreground="#FF732C2C" FontWeight="Bold" FontSize="20"/>
+            <TextBox IsReadOnly="True" HorizontalAlignment="Left" Height="23" Margin="209,19,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="322" Background="#FFFFE0DB" BorderBrush="#FFFFE0DB">
+                <TextBox.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="10"/>
+                    </Style>
+                </TextBox.Resources>
+            </TextBox>
+            <TextBox IsReadOnly="True" Visibility="Hidden" x:Name="disactualborder" HorizontalAlignment="Left" Height="22" Margin="420,19,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="96" Background="#FFBB7575" BorderBrush="#FFBB7575">
+                <TextBox.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="10"/>
+                    </Style>
+                </TextBox.Resources>
+            </TextBox>
+            <TextBox x:Name="actualborder" HorizontalAlignment="Left" Height="23" Margin="221,19,0,0" TextWrapping="Wrap" IsReadOnly="True" Text="" VerticalAlignment="Top" Width="98" Foreground="#FF882C2C" Background="#FFBB7575" SelectionOpacity="0.1" OpacityMask="#FFEADBDB" BorderBrush="#FFBB7575">
+                <TextBox.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="10"/>
+                    </Style>
+                </TextBox.Resources>
+            </TextBox>
+            <Label x:Name="actual" Content="актуальные" HorizontalAlignment="Left" Margin="230,15,0,0" VerticalAlignment="Top" Foreground="#FF882C2C" FontWeight="Bold" MouseDown="actual_MouseDown"/>
+            <Label x:Name="disactual" Content="завершенные" HorizontalAlignment="Left" Margin="425,16,0,0" VerticalAlignment="Top" Foreground="#FF882C2C" FontWeight="Bold" MouseDown="disactual_MouseDown"/>
+            <Border Margin="37,376,475,11" Background="#FFFFE0DB" CornerRadius="10" RenderTransformOrigin="0.5,0.5">
+                <Border.RenderTransform>
+                    <TransformGroup>
+                        <ScaleTransform/>
+                        <SkewTransform/>
+                        <RotateTransform Angle="-0.106"/>
+                        <TranslateTransform/>
+                    </TransformGroup>
+                </Border.RenderTransform>
+                <Grid Margin="0,1,0,0">
+                    <Label Content="Главная" HorizontalAlignment="Right" Margin="0,21,221,0" VerticalAlignment="Top" Width="57" Height="29" Foreground="#FF7F3636" FontWeight="Bold"/>
+                    <Label Content="Корзина" HorizontalAlignment="Right" Margin="0,21,151,0" VerticalAlignment="Top" Width="65" Height="29" Foreground="#FF7F3636" FontWeight="Bold"/>
+                    <Label Content="Заказы" HorizontalAlignment="Right" Margin="0,21,72,0" VerticalAlignment="Top" Width="67" Height="29" Foreground="#FF7F3636" FontWeight="Bold"/>
+                    <Label Content="Профиль" HorizontalAlignment="Right" Margin="0,21,0,0" VerticalAlignment="Top" Width="72" Height="29" Foreground="#FF7F3636" FontWeight="Bold"/>
+                    <Image x:Name="glavnaya" Margin="18,4,228,19" Source="C:\Users\User\source\repos\est_Api\Registration_wpf\Src\Снимок экрана 2025-11-01 102642.png" MouseDown="glavnaya_MouseDown"/>
+                </Grid>
+            </Border>
+            <Image x:Name="korzina" HorizontalAlignment="Left" Height="28" Margin="114,377,0,0" VerticalAlignment="Top" Width="56" Source="C:\Users\User\source\repos\est_Api\Registration_wpf\Src\Снимок экрана 2025-11-01 103023.png" MouseDown="korzina_MouseDown"/>
+            <Image HorizontalAlignment="Left" Height="28" Margin="190,377,0,0" VerticalAlignment="Top" Width="52" RenderTransformOrigin="0.708,0.551" Source="C:\Users\User\source\repos\est_Api\Registration_wpf\Src\Снимок экрана 2025-11-03 204938.png"/>
+            <Image x:Name="profil" HorizontalAlignment="Left" Height="26" Margin="269,377,0,0" VerticalAlignment="Top" Width="43" Source="C:\Users\User\source\repos\est_Api\Registration_wpf\Src\Снимок экрана 2025-11-01 104501.png" MouseDown="profil_MouseDown"/>
+
+            <ScrollViewer VerticalScrollBarVisibility="Auto" Margin="173,61,70,138">
+                <ItemsControl x:Name="ItemsControlTovars">
+                    <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <WrapPanel Orientation="Vertical"/>
+                        </ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+
+                    <ItemsControl.ItemContainerStyle>
+                        <Style TargetType="ContentPresenter">
+                            <Setter Property="Margin" Value="5"/>
+                        </Style>
+                    </ItemsControl.ItemContainerStyle>
+
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <local:KartochkaZakaza DataContext="{Binding}" Width="376" Height="161"/>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </ScrollViewer>
+
+        </Grid>
+    </Viewbox>
+</Window>
